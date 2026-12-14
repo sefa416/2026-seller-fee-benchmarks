@@ -1,0 +1,20 @@
+{
+  "updated": "2026-12",
+  "source": "https://allfeecalc.com/2026-seller-fee-comparison-table/",
+  "platforms": [
+    {"name": "Wise Transfer", "category": "payments", "percent": 0.43, "fixed_usd": 1.15, "fee_on_100": 1.58, "url": "https://allfeecalc.com/wise-international-transfer-fee-calculator/"},
+    {"name": "Stripe US", "category": "payments", "percent": 2.9, "fixed_usd": 0.30, "fee_on_100": 3.20, "url": "https://allfeecalc.com/stripe-fee-calculator/"},
+    {"name": "PayPal Checkout", "category": "payments", "percent": 3.49, "fixed_usd": 0.49, "fee_on_100": 3.98, "url": "https://allfeecalc.com/paypal-fee-calculator/"},
+    {"name": "Paddle SaaS MoR", "category": "payments", "percent": 5.0, "fixed_usd": 0.50, "fee_on_100": 5.50, "url": "https://allfeecalc.com/paddle-saas-tax-fee-calculator/"},
+    {"name": "Shopify Basic", "category": "marketplace", "percent": 2.9, "fixed_usd": 0.30, "monthly_usd": 39, "fee_on_100": 3.20, "url": "https://allfeecalc.com/shopify-fee-calculator/"},
+    {"name": "TikTok Shop US", "category": "marketplace", "percent": 6.0, "fixed_usd": 0.0, "fee_on_100": 6.00, "url": "https://allfeecalc.com/tiktok-shop-fee-calculator/"},
+    {"name": "Etsy US", "category": "marketplace", "percent": 9.5, "fixed_usd": 0.45, "fee_on_100": 9.95, "url": "https://allfeecalc.com/etsy-fee-calculator/"},
+    {"name": "Mercari US", "category": "marketplace", "percent": 10.0, "fixed_usd": 0.0, "fee_on_100": 10.00, "url": "https://allfeecalc.com/mercari-fee-calculator/"},
+    {"name": "eBay US", "category": "marketplace", "percent": 13.25, "fixed_usd": 0.40, "fee_on_100": 13.65, "url": "https://allfeecalc.com/ebay-fee-calculator/"},
+    {"name": "Amazon FBM", "category": "marketplace", "percent": 15.0, "fixed_usd": 0.0, "fee_on_100": 15.00, "url": "https://allfeecalc.com/amazon-fbm-profit-calculator/"},
+    {"name": "Amazon FBA", "category": "marketplace", "percent": 15.0, "fixed_usd": 5.20, "fee_on_100": 20.20, "url": "https://allfeecalc.com/amazon-fba-profit-calculator/"},
+    {"name": "Kick Subs", "category": "creator", "percent": 5.0, "fixed_usd": 0.0, "fee_on_100": 5.00, "url": "https://allfeecalc.com/kick-100k-subs-payout-calculator/"},
+    {"name": "Upwork", "category": "freelance", "percent": 10.0, "fixed_usd": 0.0, "fee_on_100": 10.00, "url": "https://allfeecalc.com/upwork-fee-calculator/"},
+    {"name": "Fiverr", "category": "freelance", "percent": 20.0, "fixed_usd": 0.0, "fee_on_100": 20.00, "url": "https://allfeecalc.com/fiverr-fee-calculator/"}
+  ]
+}
